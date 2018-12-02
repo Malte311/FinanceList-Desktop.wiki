@@ -1,5 +1,5 @@
 - **[[Views|Views]]**
-    - [[Overview page|Overview]]
+    - [[Overview page|Overview page]]
     - [[Balances page|Balances]]
     - [[Settings page|Settings]]
     - [[Help page|Help]]
