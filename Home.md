@@ -1,6 +1,6 @@
-Welcome to the FinanceList-Desktop wiki!
+# Welcome to the FinanceList-Desktop wiki!
 
-Navigation:
+## Navigation:
 - **[[Views|Views]]**
     - [[Overview page|Overview page]]
     - [[Balances page|Balances page]]
