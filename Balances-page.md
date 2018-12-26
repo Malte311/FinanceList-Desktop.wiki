@@ -1,4 +1,7 @@
 # Balances page
+<p align="center">
+    [[https://github.com/Malte311/FinanceList-Desktop/blob/master/res/balances_page.gif|alt=Balances page]]
+</p>
 <p lang="en">
     This page contains detailed information about current balances and
     all earnings and spendings. Available views are:
