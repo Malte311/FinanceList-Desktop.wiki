@@ -35,5 +35,13 @@
                 do not lose track of them. Of course, you can edit them or delete them
                 here if you want to.
             </p>
+        <li lang="en"> PDF Export </li>
+            <p align="center">
+                [[https://github.com/Malte311/FinanceList-Desktop/blob/master/res/pdf_export.gif|alt=PDF Export]]
+            </p>
+            <p lang="en">
+                You can download a monthly overview (for an arbitrary month)
+                at the bottom of the balances page as a PDF-file.
+            </p>
     </ul>
 </p>
