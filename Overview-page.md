@@ -1,6 +1,6 @@
 # Overview page
 <p align="center">
-    <img alt="Overview page" src="../res/overview_page.gif" width="800" height="400">
+    [[https://github.com/Malte311/FinanceList-Desktop/blob/master/res/overview_page.gif|alt=Overview page]]
 </p>
 <p lang="en">
     This page gives you a rough overview about the current situation.
