@@ -1,5 +1,7 @@
 # Welcome to the FinanceList-Desktop wiki!
 
+The Wiki is currently in progress.
+
 ## Navigation:
 - **[[Overview page|Overview page]]**
 - **[[Balances page|Balances page]]**
