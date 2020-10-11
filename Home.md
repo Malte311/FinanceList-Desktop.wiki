@@ -18,6 +18,8 @@ The overview page contains some more overviews:
 
 ## Balances Page
 
+On the balances page, you can filter your data by different criteria. The resulting overview allows you to sort and edit your transactions or to take a look at a visual representation of the data in form of a chart.
+
 ## Settings Page
 
 This page is for adjusting the settings of the application. Currently, there are three possible settings you can maintain:
