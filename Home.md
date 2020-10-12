@@ -6,6 +6,8 @@ There are two main pages, namely the overview page and the balances page. Additi
 
 ## Overview Page
 
+![Overview](https://github.com/Malte311/FinanceList-Desktop/blob/media/overview-page.png)
+
 The overview page is the starting point of the application and it gives you an overview of all your budgets. You can add new budgets and edit budgets here as well. Moreover, this is the place where you can add new transactions. Transactions can be recurring, i.e., they can be executed repeatedly at a given interval rate and there is an overview of all recurring transactions on this page as well.
 
 Another feature is _automated allocation_: Automated allocation allows you to split your earnings across multiple budgets by a given distribution policy, i.e., you can set a percentage value for each budget and each budget will get this percentage of the total sum.
@@ -18,9 +20,14 @@ The overview page contains some more overviews:
 
 ## Balances Page
 
+![Balances-1](https://github.com/Malte311/FinanceList-Desktop/blob/media/balances-page-1.png)
+![Balances-2](https://github.com/Malte311/FinanceList-Desktop/blob/media/balances-page-2.png)
+
 On the balances page, you can filter your data by different criteria. The resulting overview allows you to sort and edit your transactions or to take a look at a visual representation of the data in form of a chart.
 
 ## Settings Page
+
+![Settings](https://github.com/Malte311/FinanceList-Desktop/blob/media/settings-page.png)
 
 This page is for adjusting the settings of the application. Currently, there are three possible settings you can maintain:
 
