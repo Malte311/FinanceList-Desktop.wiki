@@ -1,1 +1,1 @@
-_FinanceList-Desktop Wiki - 11.10.2020_
+_FinanceList-Desktop Wiki - 12.10.2020_
